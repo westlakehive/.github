@@ -11,20 +11,21 @@ A student-initiated, unofficial developer community at Westlake University. Volu
 
 ## Services · 服务
 
+> **当前仅开放校园内网访问，请使用校园网访问。**  
+> **Currently available only on the campus intranet; please use the campus network to access.**
+
 ### IAM · 身份与授权
 
-**中文：** 统一的身份与授权服务：Keycloak OIDC 单点登录、平台级角色与分组、邀请与准入、审计记录，以及面向 CLI 和 AI Agent 的通用 PAT。
+统一的身份与授权服务：Keycloak OIDC 单点登录、平台级角色与分组、邀请与准入、审计记录，以及面向 CLI 和 AI Agent 的通用 PAT。
 
-**English:** Unified identity and authorization: Keycloak OIDC single sign-on, platform-scoped roles and groups, onboarding, audit trails, and universal PATs for CLI and AI agents.
+Unified identity and authorization: Keycloak OIDC single sign-on, platform-scoped roles and groups, onboarding, audit trails, and universal PATs for CLI and AI agents.
 
-产品页 · Website：<https://iam.westlakehive.com/>  
-开发者文档 · Docs：<https://iam.westlakehive.com/docs>
+Website：<https://iam.westlakehive.com/> · Docs：<https://iam.westlakehive.com/docs>
 
 ### DNS · 域名与邮箱基础设施
 
-**中文：** 项目域名、DNS、邮箱域记录与 TLS 证书控制台：支持项目域名申请、DNS 修订与发布、邮件服务商记录、证书签发，以及 API / PAT 自动化接入。
+项目域名、DNS、邮箱域记录与 TLS 证书控制台：支持项目域名申请、DNS 修订与发布、邮件服务商记录、证书签发，以及 API / PAT 自动化接入。
 
-**English:** A control plane for project domains, DNS, mail-domain records, and TLS certificates — with revisions, publishing, approvals, and API / PAT automation.
+A control plane for project domains, DNS, mail-domain records, and TLS certificates — with revisions, publishing, approvals, and API / PAT automation.
 
-产品页 · Website：<https://dns.westlakehive.com/>  
-API 文档 · Docs：<https://dns.westlakehive.com/docs>
+Website：<https://dns.westlakehive.com/> · Docs：<https://dns.westlakehive.com/docs>
